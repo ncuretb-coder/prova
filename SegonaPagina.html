@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Reserva</title>
+
+        <link rel="stylesheet" href="SegonaPagina.css">
+
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+            rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <header>
+            <img src="https://babek.es/img/logo.png" alt="Logo Babek">
+
+            <span class="material-symbols-outlined menu">
+                menu
+            </span>
+
+        </header>
+
+        <main>
+
+            <form id="formReserva2">
+                <button type="submit" class="tornar"
+                    formaction="PaginaReserva.html">
+                    <span
+                        class="material-symbols-outlined">arrow_back_ios</span>
+                </button>
+
+                <h1>Reserva amb nosaltres</h1>
+
+                <label for="num_perones">Num. de persones</label>
+                <input id="num_perones" type="number"
+                    placeholder=" Num. de persones" max="20" min="1">
+
+                <div class="data">
+                    <label for="date">Data</label>
+                    <input id="date" type="date">
+                </div>
+
+                <label for="zona">Zona:</label>
+                <select name="zona" id="zona">
+                    <!-- <option value></option>
+                    <option value="Exeterior">Exterior</option>
+                    <option value="Interior">Interior</option>
+                    <option value="Terrassa">Terrassa</option>
+                    <option value="Barra">Barra</option>
+                    <option value="Zona VIP">Zona VIP</option> -->
+                </select>
+
+                <!-- <label for="name">Hora:</label>
+                <div class="hores" id="hores">
+                    <button data-time="13:00h" class="actiu" type="button">13:00h</button>
+                    <button data-time="13:30h" type="button">13:30h</button>
+                    <button data-time="14:00h" type="button">14:00h</button>
+                    <button data-time="14:30h" type="button">14:30h</button>
+                    <button data-time="15:00h" type="button">15:00h</button>
+                    <button data-time="15:30h" type="button">15:30h</button>
+                    <button data-time="20:00h" type="button">20:00h</button>
+                    <button data-time="20:30h" type="button">20:30h</button>
+                    <button data-time="21:00h" type="button">21:00h</button>
+                    <button data-time="21:30h" type="button">21:30h</button>
+                    <button data-time="22:00h" type="button">22:00h</button>
+                </div> -->
+                <div id="hores" class="hores"> </div>
+
+                <input id="time-input" type="hidden" name="time" />
+
+         <div class="camp">
+            <label for="observacions">Observacions</label>
+            <textarea name="observacions" id="observacions" placeholder="Tens alguna al·lèrgia?"></textarea>
+        </div>
+
+                <button id="reservar" type="submit" class="boto"
+                    formaction="TerceraPagina.html">
+                    Reservar
+                </button>
+
+            </form>
+
+        </main>
+        <script src="../ApiRestaurant/script.js"></script>
+    </body>
+
+</html>

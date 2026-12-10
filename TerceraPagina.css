@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background-image: url("comida.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+
+header {
+    background-color: #356f9f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+   
+}
+
+
+header img {
+    width: 120px;
+}
+
+
+.menu {
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+
+
+}
+
+
+form {
+    background-color: #97c5e9;
+    width: 90%;
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #3b2416;
+}
+
+
+
+
+
+
+input {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 18px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #418dcb;
+    outline: none;
+}
+
+
+input:focus {
+    border-color: #418dcb;
+}
+
+
+.side {
+    display: flex;
+    gap: 12px;
+}
+
+
+.child {
+    width: 100%;
+}
+
+
+
+
+
+
+.boto, .boto2{
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    background:  #418dcb;
+    margin-top: 20px;
+    justify-content: center;
+ cursor: pointer;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;    
+    transition: 0.3s;
+}
+
+
+.boto:hover  {
+    transform: scale(1.05);
+    background-color:  #356f9f;
+}
+
+.boto2:hover  {
+    transform: scale(1.05);
+    background-color:  #356f9f;
+}
+
+.num {
+    width: 68%;
+    height: 40px;
+}
+
+
+select{
+    width: 150px;
+    height: 38px;
+    border-radius: 10px;
+    border-color: #418dcb;
+    border: 2px solid #418dcb;
+    padding: 5px 10px;
+
+
+/* Per separar el select del botò */
+
+
+    margin-bottom: 20px;
+}
+
+
